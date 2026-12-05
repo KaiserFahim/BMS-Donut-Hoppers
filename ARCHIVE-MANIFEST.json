@@ -1,0 +1,10 @@
+{
+  "name": "Donut-Hoppers",
+  "repo": "BMS-Donut-Hoppers",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\Github Repos\\Donut-Hoppers",
+  "upstream_remote": "https://github.com/dominik-kaspar-dev/Donut-Hoppers.git",
+  "source_files": [],
+  "scope": "Local Minecraft fork/build source snapshot; upstream licenses retained; no rebuild performed"
+}
